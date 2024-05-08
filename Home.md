@@ -3,7 +3,17 @@ Welcome to the CONTENT-MANAGEMENT-SYSTEM-FOR-FISHERY-DAM wiki!
 
 Tamilnadu is home to many dams and supplies that give a wellspring of fish to utilization and exchange. Notwithstanding, during that cycle, the information is dealt with physically. We propose a versatile and web application-based answer for fish cultivating and its promoting cycle. This sort of innovation can give a more proficient and powerful approach to dealing with the fish cultivating interaction, and it can assist with working on the showcasing of fish items, particularly for those approaching from dams. Having a unified framework that gathers and stores information on fish cultivating, for example, the quantity of fish got, and seller orders, is for sure smart. Thusly, the application can assist with smoothing out the cycle and give exact data to all gatherings engaged with the fish cultivating industry. Likewise great you're thinking about UI plan for the application, as this can make it more open and simple to use for all clients. The substance the executives framework can likewise assist with coordinating and overseeing data about anglers, merchants, and conditional information, which can assist with working with correspondence and exchanges between them. By and large, our proposition might possibly upset the fish cultivating industry by utilizing current innovation and computerization. It can assist with expanding efficiency, benefit, and supportability, while additionally working on the nature of fish items and their showcasing.
 
-
+HOME PAGE
 ![DAM HOME PAGE](https://github.com/VINITHJIR/CONTENT-MANAGEMENT-SYSTEM-FOR-FISHERY-DAM/assets/153160710/c9747fa4-14d9-4c0b-b31c-e38ca4cac108)
-![fm data entry](https://github.com/VINITHJIR/CONTENT-MANAGEMENT-SYSTEM-FOR-FISHERY-DAM/assets/153160710/546f92ff-d621-4c95-8f4a-0ba34698b2f6)
+
+OPERATOR LOGIN 
+
+![oplogin 2](https://github.com/VINITHJIR/CONTENT-MANAGEMENT-SYSTEM-FOR-FISHERY-DAM/assets/153160710/ea0c5344-e5de-4a59-b00e-9eb5cbb7aa5f)
+
+OPERATOR DASHBOARD
+![image](https://github.com/VINITHJIR/CONTENT-MANAGEMENT-SYSTEM-FOR-FISHERY-DAM/assets/153160710/cd28ab7a-0c94-459f-ba6b-39d60e03f7b6)
+
+
+
+
 
